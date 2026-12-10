@@ -55,4 +55,4 @@ excel = ["dep:calamine", "dep:chrono"]
 
 [dev-dependencies]
 # Excel 読取テスト用の xlsx 生成(テストのみ。フィクスチャのバイナリコミットを避ける)
-rust_xlsxwriter = "0.102.0"
+rust_xlsxwriter = "0.105.0"
