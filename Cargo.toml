@@ -3,7 +3,7 @@ name = "job-formatter-core"
 description = "Industry-agnostic job-feed formatting engine: company CSV/Excel/JSON/JSONL → normalized JSONL → per-media rows. Parallel, order-preserving, fault-isolating, UTF-8/Shift_JIS auto-detection"
 version = "0.2.0"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.89"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
 repository = "https://github.com/uiuifree/job-formatter-core"
@@ -27,7 +27,7 @@ encoding_rs = "0.8"
 # 行単位の並列変換・並列シリアライズ(速度要件: 10 万件を数分以内)
 rayon = "1"
 # Excel(xlsx)読取(pure Rust の事実上の標準。dates はセルの日付判定・ISO 文字列化に必要)
-calamine = { version = "0.38.0", features = ["dates"], optional = true }
+calamine = { version = "0.40.0", features = ["dates"], optional = true }
 # Excel 日付セルの年月日・時分秒への分解(calamine dates が返す日時型の読み取り)
 chrono = { version = "0.4", default-features = false, optional = true }
 
