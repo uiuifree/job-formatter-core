@@ -5,6 +5,20 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-12-16
+
+### Changed
+
+- **Breaking:** The minimum supported Rust version is now 1.89 (was 1.88), because calamine 0.39
+  and later require it. The API is unchanged; projects built with Rust 1.88 need to update their
+  toolchain.
+
+### Security
+
+- The `excel` feature now depends on calamine 0.40 (was 0.38), which fixes RUSTSEC-2026-0628
+  (panics and unbounded allocation on crafted `.xls` / `.xlsb` / `.ods` files). This crate only
+  reads `.xlsx`, but depending on the old version made `cargo audit` fail for dependents.
+
 ## [0.2.0] - 2026-11-26
 
 ### Changed
